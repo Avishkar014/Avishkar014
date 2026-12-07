@@ -1,95 +1,162 @@
-<h1 align="center">Hi 👋, I'm Avishkar Tambe</h1>
+# Hi 👋, I'm Avishkar Tambe
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?
-  font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=650&
-  lines=MERN+Stack+Developer+Intern;Backend+%7C+Node.js+%7C+FastAPI;Real-Time+Systems+%7C+WebSockets;Building+Scalable+Full-Stack+Applications" />
-</p>
+\<h3 align="center">AI Engineer | Full-Stack Developer | Backend Developer\</h3>
 
-<p align="center">
-  <a href="https://avishkar-portfolio.onrender.com/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/avishkar-tambe">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin"/>
-  </a>
-  <a href="mailto:avishkartambe014@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
+\<p align="center">
+&#x20; Building intelligent applications, AI-powered solutions, and scalable full-stack systems.
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://avishkar-portfolio.onrender.com/](https://avishkar-portfolio.onrender.com/)">
+&#x20;   \<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=vercel\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://www.linkedin.com/in/avishkar-tambe/](https://www.linkedin.com/in/avishkar-tambe/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="mailto\:avishkartambe014\@gmail.com">
+&#x20;   \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Avishkar014](https://github.com/Avishkar014)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
 
 ---
 
 ## 🚀 About Me
-- MERN Stack Developer Intern with hands-on **end-to-end system development**
-- Strong in **REST APIs, JWT Authentication, WebSockets & Real-Time Data**
-- Experience with **React, Node.js, Express, FastAPI, MongoDB, PostgreSQL**
-- Passionate about building **scalable, production-ready applications**
+
+- AI + Full-Stack Developer passionate about building intelligent, real-world applications.
+- Experienced in developing end-to-end applications, backend services, and RESTful APIs.
+- Working with LLM integrations, AI-powered features, and agent-based workflows.
+- Strong foundation in React.js, Node.js, Express.js, Python, and database design.
+- Interested in scalable system architecture, AI engineering, and intelligent automation.
+- Published research on chatbot testing frameworks.
 
 ---
 
-## 🛠 Tech Stack
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,python,fastapi,mongodb,postgres,mysql,aws,docker,git&perline=6" />
-</p>
+## 🛠️ Technical Skills
+
+### Artificial Intelligence & AI Engineering
+
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge](https://img.shields.io/badge/Generative_AI-412991?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/LLM_Integration-000000?style=for-the-badge](https://img.shields.io/badge/LLM_Integration-000000?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/AI_Agents-1C7C54?style=for-the-badge](https://img.shields.io/badge/AI_Agents-1C7C54?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
+\</p>
+
+### Frontend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind](https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind)" />
+\</p>
+
+### Backend Development
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,python,fastapi](https://skillicons.dev/icons?i=nodejs,express,python,fastapi)" />
+\</p>
+
+### Databases & Infrastructure
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=postgres,mongodb,mysql,aws,docker,git,github](https://skillicons.dev/icons?i=postgres,mongodb,mysql,aws,docker,git,github)" />
+\</p>
+
+### Core Engineering
+
+- REST API Development
+- JWT Authentication & Authorization
+- Role-Based Access Control (RBAC)
+- WebSockets & Real-Time Communication
+- Database Design & Integration
+- API Integration & System Architecture
+- Testing, Debugging & Performance Optimization
 
 ---
 
-## 📌 Featured Projects
+## 💻 Featured Projects
 
-### 🚀 Real-Time Control & Monitoring Web Platform
-**Tech:** FastAPI · React · WebSockets · MAVLink · PX4  
-- Built Python backend to process & stream real-time telemetry  
-- Implemented WebSocket pipelines for continuous updates  
-- Designed modular REST APIs with heartbeat & system validation  
+### 1. Yuktara – Enterprise Workforce Management Platform
 
-### 🛒 Full-Stack E-Commerce Platform (MERN)
-- JWT authentication, product management, cart & checkout  
-- Secure REST APIs with modular architecture  
-- Designed for scalability and real-world business workflows  
+**Tech Stack:** React.js · NestJS · TypeScript · PostgreSQL · Prisma · Material UI
 
-### 🌐 Personal Portfolio Website
-- Built with React & Tailwind CSS  
-- Reusable components, responsive layout, optimized performance  
+An enterprise workforce platform designed to connect employee skills, project requirements, resource allocation, and organizational workflows.
+
+- Developed modular backend services and REST APIs using NestJS.
+- Implemented JWT authentication, refresh tokens, and permission-based RBAC.
+- Built employee management, project management, and resource request workflows.
+- Implemented approval workflows, allocation management, and audit logging.
+- Developed employee matching and intelligent resource allocation capabilities.
+- Built analytics dashboards, notifications, and bulk employee data management.
+
+🔗 [GitHub Repository](https://github.com/Avishkar014/yuktara)
 
 ---
 
-## 📊 GitHub Stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Avishkar014&show_icons=true&theme=tokyonight" />
-</p>
+### 2. AI Travel Planner – AI-Powered Travel Assistant
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Avishkar014&theme=tokyonight" />
-</p>
+**Tech Stack:** React.js · Node.js · Express.js · MongoDB · Gemini API · n8n
+
+An AI-powered application designed to simplify travel planning through personalized recommendations and intelligent itinerary generation.
+
+- Integrated Google's Gemini API for AI-powered travel assistance.
+- Developed backend services using Node.js and Express.js.
+- Implemented JWT-based authentication and MongoDB integration.
+- Connected automated workflows using n8n.
+- Built an interactive frontend for travel planning and user interactions.
+
+🔗 [Explore My GitHub Projects](https://github.com/Avishkar014?tab=repositories)
+
+---
+
+### 3. One User One Agent – AI Agent System
+
+**Tech Stack:** Python · AI Agents · Agent Workflows
+
+An AI-focused project exploring user-specific agent workflows and intelligent task execution.
+
+- Explored structured agent workflows and task execution.
+- Worked on designing modular AI agent components.
+- Focused on reliable execution, validation, and automated testing.
+
+🔗 [Explore My GitHub Projects](https://github.com/Avishkar014?tab=repositories)
+
+---
+
+## 📚 Research & Publications
+
+### Chatbot Testing Framework
+
+Published research on chatbot testing frameworks in Springer.
+
+- Research focused on systematic chatbot testing and evaluation.
+- Explores approaches to improving chatbot reliability and testing.
+
+📄 [Read Research Paper – Springer](https://doi.org/10.1007/s12652-026-05091-6)
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Avishkar014&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Avishkar014\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Avishkar014&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Avishkar014\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Avishkar014&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Avishkar014\&theme=tokyonight\&hide_border=true)" /> \</p>
 
 ---
 
 ## 🐍 Contribution Activity
-![snake gif](https://github.com/Avishkar014/Avishkar014/blob/output/github-contribution-grid-snake.svg)
+
+\<p align="center">   \<img src="[https://raw.githubusercontent.com/Avishkar014/Avishkar014/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Avishkar014/Avishkar014/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" /> \</p>
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Avishkar014&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Avishkar014&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=Avishkar014\&label=Profile%20Views\&color=0e75b6\&style=flat)" />
+\</p>
 
----
+\<h3 align="center">💡 Building intelligent systems. Engineering scalable applications. Exploring the future of AI.\</h3>
 
-⭐ **Focused on building clean, scalable systems and real-world applications**
-
-
-<!--
-**Avishkar014/Avishkar014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+\<p align="center">
+&#x20; ⭐ Feel free to explore my repositories and connect with me!
+\</p>
