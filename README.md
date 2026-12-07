@@ -27,7 +27,7 @@
 
 - AI + Full-Stack Developer passionate about building intelligent, real-world applications.
 - Experienced in developing end-to-end applications, backend services, and RESTful APIs.
-- Working with LLM integrations, AI-powered features, and agent-based workflows.
+- Exploring LLM integrations, AI-powered features, and agent-based workflows.
 - Strong foundation in React.js, Node.js, Express.js, Python, and database design.
 - Interested in scalable system architecture, AI engineering, and intelligent automation.
 - Published research on chatbot testing frameworks.
@@ -106,7 +106,7 @@ An AI-powered application designed to simplify travel planning through personali
 - Connected automated workflows using n8n.
 - Built an interactive frontend for travel planning and user interactions.
 
-🔗 [Explore My GitHub Projects](https://github.com/Avishkar014?tab=repositories)
+🔗 [Explore Repository](https://github.com/Avishkar014?tab=repositories)
 
 ---
 
@@ -117,10 +117,10 @@ An AI-powered application designed to simplify travel planning through personali
 An AI-focused project exploring user-specific agent workflows and intelligent task execution.
 
 - Explored structured agent workflows and task execution.
-- Worked on designing modular AI agent components.
+- Designed modular AI agent components.
 - Focused on reliable execution, validation, and automated testing.
 
-🔗 [Explore My GitHub Projects](https://github.com/Avishkar014?tab=repositories)
+🔗 [Explore Repository](https://github.com/Avishkar014?tab=repositories)
 
 ---
 
@@ -147,7 +147,9 @@ Published research on chatbot testing frameworks in Springer.
 
 ## 🐍 Contribution Activity
 
-\<p align="center">   \<img src="[https://raw.githubusercontent.com/Avishkar014/Avishkar014/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Avishkar014/Avishkar014/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" /> \</p>
+\<p align="center">
+&#x20; \<img src="[https://raw.githubusercontent.com/Avishkar014/Avishkar014/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/Avishkar014/Avishkar014/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" />
+\</p>
 
 ---
 
